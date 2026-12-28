@@ -8,6 +8,6 @@ Bounty: [https://make.fun/bounty/u-luna-dev-one-polite-rule-for-the-office-micro
 
 Entry program: `main.py` writes the entry to `/output/`.
 
-Draft: cover the food, clean the splatters, and keep fish out of
-the shared microwave.
+One polite rule, three courtesies: cover the soup, wipe the
+splatters, and never reheat fish where colleagues must breathe.
 Run `python3 main.py` and read `entry.txt` under `$OUTPUT_DIR`.

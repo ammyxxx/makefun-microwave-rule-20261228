@@ -2,7 +2,7 @@
 import os as _os
 from pathlib import Path as _Path
 
-ENTRY_TEXT = 'Please cover your food, clean up splatters, and do not reheat fish in the office microwave.'
+ENTRY_TEXT = 'Kindly cover your soup, wipe your splatters, and never, ever reheat fish where colleagues must breathe.'
 
 
 def emit_entry():
